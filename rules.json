@@ -1,0 +1,5 @@
+{
+  "Reports": [".csv", ".tsv", ".json"],
+  "Screenshots": [".png", ".webp"],
+  "Backups": [".tar.gz", ".zip"]
+}

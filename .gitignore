@@ -1,0 +1,13 @@
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.organizer-*.jsonl
